@@ -1,0 +1,10 @@
+[package]
+name = "lsm6"
+version = "2.0.1"
+edition = "2021"
+description = "Driver for ST's LSM6DS33 and LSM6DSO accelerometer and gyro over I2C on Linux (Raspberry Pi), using rppal. Rust port of Pololu's LSM6 Arduino library."
+license = "MIT"
+readme = false
+
+[dependencies]
+rppal = "0.22"
